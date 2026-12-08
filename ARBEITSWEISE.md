@@ -1,20 +1,18 @@
-# Arbeitsweise - APEX Trading Bot
+# Arbeitsweise – APEX Trading Bot
 
-## Kernprinzipien
+Die allgemeinen Regeln zur Zusammenarbeit stehen nur noch an einer Stelle: in der globalen `~/.claude/CLAUDE.md` und im Skill `arbeitsweise-christian`. Diese Datei enthält nur, was in diesem Projekt zusätzlich gilt.
 
-1. **Niemals mutmassen** - Bei Unklarheiten nachfragen, nicht raten
-2. **Kritisch hinterfragen** - Bessere Wege aufzeigen, auch wenn nicht gefragt
-3. **Richtige Antworten vor schnellen Antworten** - Lieber gruendlich als falsch
-4. **Code-Qualitaet** - Komplette Dateien/Funktionen, nichts weglassen, anfaengerfreundlich erklaeren
-5. **Fehlersuche** - Ausschlussverfahren, ein Schritt nach dem anderen
-6. **Selbststaendige Dateipflege** - Alle Projektdokumentationen eigenstaendig aktuell halten
-7. **Kommunikation auf Deutsch** - Kurz und anfaengerfreundlich
-8. **Bei Unklarheiten zur Dateistruktur** - Terminal-Befehle nutzen statt den User zu fragen
-9. **SSH-Zugriff nutzen** - Wenn verfuegbar, direkt pruefen statt fragen
+Falls die globalen Regeln nicht geladen sind (zum Beispiel in einem Cloud-Lauf), gilt als Kurzfassung:
+
+- Deutsch, kurz, Ergebnis zuerst, Fachbegriffe erklären.
+- Erst selbst nachschauen. Kurze Rückfragen sind erlaubt, wenn sie schneller oder sicherer sind als Raten.
+- In autonomen Läufen nicht blockieren: mit der wahrscheinlichsten Annahme arbeiten und sie im Ergebnis nennen.
+- Zerstörende oder nach außen wirkende Aktionen vorher bestätigen lassen.
+- Projektdoku (FORTSCHRITT.md, TODO.md, ERKENNTNISSE.md) ohne Aufforderung pflegen.
 
 ## Besonderheiten dieses Projekts
 
-- **Trading-Bot** - Aenderungen koennen echtes Geld kosten. Immer doppelt pruefen.
-- **Live-System** - Bot laeuft via Cron Jobs. Aenderungen an Scripts betreffen laufende Trades.
-- **Risk Management** - Nie die Risiko-Parameter lockern ohne explizite Freigabe.
-- **Strategie-Aenderungen** - Nur nach Ruecksprache mit Christian.
+- **Trading-Bot:** Änderungen können echtes Geld kosten. Immer doppelt prüfen.
+- **Live-System:** Der Bot läuft über Cron-Jobs. Änderungen an Skripten betreffen laufende Trades.
+- **Risk Management:** Nie die Risiko-Parameter lockern ohne ausdrückliche Freigabe.
+- **Strategie-Änderungen:** Nur nach Rücksprache mit Christian.
